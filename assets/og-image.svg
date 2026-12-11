@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="630" viewBox="0 0 1200 630">
+  <defs>
+    <radialGradient id="g" cx="50%" cy="40%" r="70%">
+      <stop offset="0" stop-color="#003d1a"/><stop offset="1" stop-color="#000"/>
+    </radialGradient>
+  </defs>
+  <rect width="1200" height="630" fill="url(#g)"/>
+  <g fill="#00ff66" font-family="Courier New, monospace" opacity=".18" font-size="22">
+    <text x="40" y="60">01001110 ghost 10110 root 0xA3F9 11010</text>
+    <text x="500" y="130">0x7FFE 10101 trace 00110 shell 1101</text>
+    <text x="80" y="590">sudo 10011 access 0x00FF 11100 key</text>
+    <text x="700" y="570">11001 payload 0xDEAD 01011 hash</text>
+  </g>
+  <rect x="120" y="110" width="960" height="410" rx="16" fill="#020a04" stroke="#00ff66" stroke-width="3"/>
+  <line x1="120" y1="160" x2="1080" y2="160" stroke="#00ff66" stroke-width="2"/>
+  <circle cx="152" cy="135" r="9" fill="#00ff66"/>
+  <circle cx="184" cy="135" r="9" fill="#00ff66" opacity=".6"/>
+  <circle cx="216" cy="135" r="9" fill="#00ff66" opacity=".3"/>
+  <g font-family="Courier New, monospace" fill="#00ff66">
+    <text x="160" y="250" font-size="26" opacity=".8">root@ghost:~$ hack target</text>
+    <text x="160" y="360" font-size="120" font-weight="bold" letter-spacing="10">GHOST-OS</text>
+    <text x="164" y="420" font-size="32">Hollywood-style hacker terminal simulator</text>
+    <text x="164" y="480" font-size="24" opacity=".7">Matrix rain  |  Radar  |  Voice  |  Pure HTML, CSS, JS</text>
+  </g>
+  <text x="1080" y="585" text-anchor="end" font-family="Courier New, monospace" font-size="24" fill="#00ff66" opacity=".8">github.com/nullroute007/ghost-os</text>
+</svg>

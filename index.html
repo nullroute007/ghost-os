@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>GHOST-OS v3 // Terminal</title>
+<link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+<canvas id="rain"></canvas>
+<div id="alert"></div>
+
+<div id="boot"><div><h1>GHOST-OS</h1><p id="bp">[ click to initialize ]</p></div></div>
+<div id="ov"><div><h1 id="ovt"></h1><p id="ovs"></p></div></div>
+
+<div class="wrap">
+  <div class="win">
+    <div class="bar"><span>root@ghost-os:~#</span><span>MISSION <b id="mt">00:00</b> &nbsp; <span id="clock"></span></span></div>
+    <div id="out" role="log" aria-live="polite"></div>
+    <div class="row"><span>root@ghost:~$</span><input id="in" autocomplete="off" spellcheck="false" aria-label="command"></div>
+  </div>
+
+  <div class="win side">
+    <canvas id="radar" width="300" height="300"></canvas>
+    <h4>SYSTEM</h4>
+    CPU <div class="meter"><i id="m1"></i></div>
+    RAM <div class="meter"><i id="m2"></i></div>
+    NET <div class="meter"><i id="m3"></i></div>
+    <h4>MEMORY DUMP</h4><div id="hex"></div>
+    <h4>TARGET</h4>
+    <select id="tsel" aria-label="target">
+      <option>Bank Server</option><option>Satellite SAT-9</option><option>Wi-Fi Router</option>
+      <option>Social Media DB</option><option>Secret Lab</option><option>Power Grid</option>
+    </select>
+    <div>IP: <span id="ip">---.---.---.---</span></div>
+    <div>STATUS: <span id="st" class="amber">IDLE</span></div>
+    <div class="btns">
+      <button id="bgo">HACK</button><button id="bdn">DENY</button>
+      <button id="bcl">clear</button><button id="bco">color</button>
+      <button id="bso">sound: off</button><button id="bvo">voice: off</button>
+      <button id="bfs">fullscreen</button>
+    </div>
+  </div>
+</div>
+<script src="js/app.js"></script>
+</body>
+</html>
