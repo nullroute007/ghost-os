@@ -1,10 +1,10 @@
-# GHOST-OS
+﻿# GHOST-OS
 
 Hollywood-style hacker terminal simulator. Pure HTML, CSS and JavaScript. No frameworks, no build step.
 
 > **Cinematic simulation. No real network activity.** Nothing is scanned, accessed or attacked.
 
-[Live Demo](https://YOUR_USERNAME.github.io/ghost-os/) | [Report Bug](../../issues/new?template=bug_report.md) | [Request Feature](../../issues/new?template=feature_request.md)
+[Live Demo](https://vercel.app) | [Report Bug](../../issues/new?template=bug_report.md) | [Request Feature](../../issues/new?template=feature_request.md)
 
 ![GHOST-OS screenshot](docs/screenshot.png)
 
@@ -21,7 +21,7 @@ Hollywood-style hacker terminal simulator. Pure HTML, CSS and JavaScript. No fra
 ## Quick start
 
 ```bash
-git clone https://github.com/YOUR_USERNAME/ghost-os.git
+git clone https://github.com/nullroute007/ghost-os.git
 cd ghost-os
 ```
 
@@ -45,10 +45,10 @@ Open `index.html` in your browser. Click the screen once to start (browsers need
 
 ```
 ghost-os/
-├── index.html
-├── css/style.css
-├── js/app.js
-└── docs/ARCHITECTURE.md
+â”œâ”€â”€ index.html
+â”œâ”€â”€ css/style.css
+â”œâ”€â”€ js/app.js
+â””â”€â”€ docs/ARCHITECTURE.md
 ```
 
 ## Browser support
