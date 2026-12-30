@@ -1,0 +1,11 @@
+﻿{
+  "name": "GHOST-OS v4 Tactical Cyber Workstation",
+  "short_name": "GHOST-OS v4",
+  "start_url": ".",
+  "display": "standalone",
+  "background_color": "#03060a",
+  "theme_color": "#00ff9d",
+  "icons": [
+    { "src": "./ghost-icon.svg", "sizes": "any", "type": "image/svg+xml", "purpose": "any maskable" }
+  ]
+}
