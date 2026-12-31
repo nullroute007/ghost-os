@@ -1,12 +1,12 @@
 ﻿import { useState } from 'react';
 import { Shield, Terminal, Globe, Cpu, RotateCcw } from 'lucide-react';
 import { useGhostStore, type VisionMode } from './store/useGhostStore';
-import { BiometricBoot } from './components/hud/BiometricBoot';
+import { BootSequence } from './components/hud/BootSequence';
 import { GhostLogo } from './components/hud/GhostLogo';
 import { WindowFrame } from './components/hud/WindowFrame';
-import { WarRoomGlobe } from './components/three/WarRoomGlobe';
-import { TmuxTerminal } from './components/terminal/TmuxTerminal';
-import { OsintWorkbench } from './components/apps/OsintWorkbench';
+import { V6WarGlobe } from './components/v6/V6WarGlobe';
+import { V6TmuxShell } from './components/v6/V6TmuxShell';
+import { V6OsintLab } from './components/v6/V6OsintLab';
 import { TelemetryDeck } from './components/hud/TelemetryDeck';
 import { RadarSweep } from './components/hud/RadarSweep';
 
@@ -19,18 +19,18 @@ export default function App() {
   } = useGhostStore();
   const [osintOpen, setOsintOpen] = useState(true);
 
-  if (!booted) return <BiometricBoot onComplete={() => setBooted(true)} />;
+  if (!booted) return <BootSequence onDone={() => setBooted(true)} />;
 
   return (
     <div className={`relative w-screen h-screen overflow-hidden ${lockdown ? 'red-alert-lockdown' : ''}`} data-vision={visionMode}>
       <header className="fixed top-0 left-0 right-0 h-11 z-30 ghost-panel px-3 flex items-center justify-between text-xs">
         <div className="flex items-center gap-3">
           <GhostLogo />
-          <span className="font-hud text-[10px] text-[var(--accent-secondary)]">WAR-ROOM v5</span>
+          <span className="font-hud text-[10px] text-[var(--accent-secondary)]">GHOST-OS v4+</span>
         </div>
         <div className="flex items-center gap-2 font-mono text-[11px]">
           <span>XP {xp}</span>
-          <span>FLAGS {capturedFlags.length}/5</span>
+          <span>FLAGS {capturedFlags.length}/4</span>
           <select
             value={visionMode}
             onChange={(e) => setVisionMode(e.target.value as VisionMode)}
@@ -49,16 +49,16 @@ export default function App() {
         <div className="flex justify-center"><RadarSweep /></div>
       </aside>
 
-      <WindowFrame win={windows.terminal}><TmuxTerminal /></WindowFrame>
-      <WindowFrame win={windows.globe}><WarRoomGlobe /></WindowFrame>
+      <WindowFrame win={windows.terminal}><V6TmuxShell /></WindowFrame>
+      <WindowFrame win={windows.globe}><V6WarGlobe /></WindowFrame>
 
       {osintOpen && (
         <div className="fixed bottom-14 right-52 z-30 w-[440px] max-w-[92vw] h-72 ghost-panel corner-brackets flex flex-col overflow-hidden">
           <div className="h-8 px-3 border-b border-[var(--border-glow)] flex items-center justify-between bg-black/65">
-            <span className="font-hud text-[10px] text-[var(--accent-primary)]">OSINT &amp; CRYPTO WORKBENCH</span>
+            <span className="font-hud text-[10px] text-[var(--accent-primary)]">OSINT &amp; CRYPTO LAB</span>
             <button onClick={() => setOsintOpen(false)} className="text-[10px] font-hud">HIDE</button>
           </div>
-          <div className="flex-1 overflow-hidden"><OsintWorkbench /></div>
+          <div className="flex-1 overflow-hidden"><V6OsintLab /></div>
         </div>
       )}
 
