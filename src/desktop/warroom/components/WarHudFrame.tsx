@@ -1,0 +1,1 @@
+﻿import React from "react"; export const WarHudFrame: React.FC<{title:string;tag?:string;children:React.ReactNode}> = ({title,tag="HUD",children}) => <section className="war-hud p-3 text-xs font-mono"><div className="flex justify-between border-b border-white/10 pb-1 mb-2"><span>+ {title}</span><span>{tag}</span></div>{children}</section>;
